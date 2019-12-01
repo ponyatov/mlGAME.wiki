@@ -1,0 +1,14 @@
+# `mlGAME.ini`
+
+```
+# metaL/GAME
+\ homoiconic game platform
+
+`mlGAME                                     `MODULE =
+'metaL/Gaming platform atop of Python/SDL'  `TITLE  =
+'Dmitry Ponyatov' `dponyatov@gmail.com //   `AUTHOR =
+
+@
+MODULE GAME
+@@
+```
